@@ -1,0 +1,13 @@
+# Compiled binaries
+*.exe
+*.obj
+*.o
+
+# Build directories
+build/
+
+# Temporary debugging files
+compile_errors.txt
+
+# Local IDE settings
+.vscode/
